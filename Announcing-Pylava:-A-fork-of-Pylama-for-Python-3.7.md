@@ -4,7 +4,7 @@ This is an announcement of the availability of Pylava, a code audit tool for Pyt
 ## What is Pylama?
 [Pylama](https://github.com/klen/pylama) is a simple and effective Python package that helps us to perform code quality checks in Python projects with ease. Pylama wraps around other popular linters and code quality tools like [pycodestyle](https://github.com/PyCQA/pycodestyle), [pydocstyle](https://github.com/PyCQA/pydocstyle/), [PyFlakes](https://github.com/pyflakes/pyflakes), [McCabe](http://nedbatchelder.com/blog/200803/python_code_complexity_microtool.html), etc., and provides a very easy to use and uniform interface to perform code auditing for Python projects.
 
-Pylama was written by [Kirill Klenov](https://github.com/klen). Kirill has done an excellent job of building and maintaining this tool for over 5 years. Incidentally, the [first commit] to Pylama was made exactly 6 years ago on 17-Aug-2018. No, this announcement was not timed to coincide with the birthday of Pylama. The timing is purely coincidental.
+Pylama was written by [Kirill Klenov](https://github.com/klen). Kirill has done an excellent job of building and maintaining this tool for over 5 years. Incidentally, the [first commit] to Pylama was made exactly 6 years ago on 17-Aug-2012. No, this announcement was not timed to coincide with the birthday of Pylama. The timing is purely coincidental.
 
 
 ## Why Fork Pylama?
