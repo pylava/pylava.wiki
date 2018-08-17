@@ -25,7 +25,7 @@ Finally, the release of Python 3.7 broke Pylama. Pylama no longer worked with Py
 
 A [pull request] to fix this issue was available. It needed to be merged and released on [PyPI](https://pypi.org/project/pylama/). But due to lack of maintenance, it seemed unlikely that merging of the pull request and subsequent release would occur anytime soon. Attempts to establish contact with the author of Pylama were unsuccessful.
 
-Without any contact with the author, we can't be sure why Pylama was not receiving any updates but from GitHub activity, it appeared that he was working on other projects and Pylama was not a priority at the time. Therefore it became necessary to fork the project, setup a new PyPI project, and release it. As a result, Pylama was forked into Pylama to continue further maintenance on the project, merge the pending pull requests, and make the project work with Python 3.7 again.
+Without any contact with the author, we couldn't be sure why Pylama was not receiving any updates but from GitHub activity, it appeared that he was working on other projects and Pylama was not a priority at the time. Therefore it became necessary to fork the project and release it with a new name on PyPI. As a result, Pylama was forked into Pylama to continue further maintenance on the project, merge the pending pull requests, and make the project work with Python 3.7 again.
 
 
 ## Welcome to Pylava
