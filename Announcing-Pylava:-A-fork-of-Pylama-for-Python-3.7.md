@@ -38,6 +38,8 @@ Pylava is now available via its own [PyPI entry](https://pypi.org/project/pylava
     pip install pylava
     pylava
 
+If there are no code quality problems detected, the second command does not provide any output.
+
 On some Python 3 distributions, you may need to replace `pip` with `pip3` in the command above. If you have been using Pylama and you are now switching to Pylava, you need to substitute all references to `pylama` with `pylava` in your project.
 
 If you find that something that used to work on Pylama does not work on Pylava, please [create an issue].
@@ -48,7 +50,7 @@ Pylava is very new. The basic usage works fine. Although it is forked from an ol
 
 At present, Pylava is being maintained by [a few collaborators](https://github.com/pyfocus/pylava/blob/master/AUTHORS.rst) who were prior users of Pylama and cared about the project enough to revive it and merge some of the pending pull requests to meet the current requirements of Python developers.
 
-To ensure that further development and maintenance of this project continues, we request users and contributors to report issues, send pull requests, and review pull requests. We appreciate all the help we can get in this area.
+To ensure that further development and maintenance of this project continues, we request users and contributors to report issues, send pull requests, and review pull requests. Ironically, running `pylava` on Pylava reports 13 issues currently. It would be nice if we can fix them. We appreciate all the help we can get with regards to improving Pylava.
 
 *[Published on 17-Aug-2018]*
 
