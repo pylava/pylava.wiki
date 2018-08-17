@@ -48,7 +48,7 @@ If you find that something that used to work on Pylama does not work on Pylava, 
 ## Request for Contributions
 Pylava is very new. The basic usage works fine. Although it is forked from an old and stable project, the renaming of the project, its package name, configuration parameters, etc. from `pylama` to `pylava` may have broken something. We request Pylama users to give Pylava a shot and if anything is found to be broken, [create an issue] to report it.
 
-At present, Pylava is being maintained by [a few collaborators](https://github.com/pyfocus/pylava/blob/master/AUTHORS.rst) who were prior users of Pylama and cared about the project enough to revive it and merge some of the pending pull requests to meet the current requirements of Python developers.
+At present, Pylava is being maintained by [a few collaborators](https://github.com/pyfocus/pylava/blob/master/AUTHORS.rst) who were prior users of Pylama and decided to revive it and merge some of the pending pull requests to meet the current requirements of Python developers.
 
 To ensure that further development and maintenance of this project continues, we request users and contributors to report issues, send pull requests, and review pull requests.
 
