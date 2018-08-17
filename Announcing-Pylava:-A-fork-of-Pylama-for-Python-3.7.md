@@ -1,4 +1,4 @@
-This is an announcement of the availability of Pylava, a code audit tool for Python forked from Pylama 7.4.3.
+This is an announcement of the availability of [Pylava](https://github.com/pyfocus/pylava), a code audit tool for Python forked from Pylama 7.4.3.
 
 
 ## What is Pylama?
