@@ -50,7 +50,11 @@ Pylava is very new. The basic usage works fine. Although it is forked from an ol
 
 At present, Pylava is being maintained by [a few collaborators](https://github.com/pyfocus/pylava/blob/master/AUTHORS.rst) who were prior users of Pylama and cared about the project enough to revive it and merge some of the pending pull requests to meet the current requirements of Python developers.
 
-To ensure that further development and maintenance of this project continues, we request users and contributors to report issues, send pull requests, and review pull requests. Ironically, running `pylava` on Pylava reports 13 issues currently. It would be nice if we can fix them. We appreciate all the help we can get with regards to improving Pylava.
+To ensure that further development and maintenance of this project continues, we request users and contributors to report issues, send pull requests, and review pull requests.
+
+Ironically, running `pylava` on Pylava reports 13 issues currently. It would be nice if we can fix them soon.
+
+We appreciate all the help we can get with regards to improving Pylava.
 
 *[Published on 17-Aug-2018]*
 
