@@ -1,4 +1,4 @@
-This is an announcement of the availability of [Pylava](https://github.com/pyfocus/pylava), a code audit tool for Python forked from Pylama 7.4.3.
+This is an announcement of the availability of [Pylava](https://github.com/pylava/pylava), a code audit tool for Python forked from Pylama 7.4.3.
 
 
 ## What is Pylama?
@@ -10,7 +10,7 @@ Pylama was written by [Kirill Klenov](https://github.com/klen). Kirill has done 
 ## Why Fork Pylama?
 Due to the remarkable stability and ease of use that Pylama offers, it has become an integral part of the development life cycle of many Python projects. However Pylama stopped receiving the maintenance updates it needs since about a year ago. The [last commit] to the project was made on 13-Sep-2017. The project appears to be effectively unmaintained since then.
 
-With the release of Python 3.6, [it became clear](https://github.com/klen/pylama/issues/89) that Pylama was in need of maintenance updates. Python 3.6 warned that `async` was about to become a reserved keyword in Python 3.7. This meant that we could no longer have a module named [async] and [import from it]. 
+With the release of Python 3.6, [it became clear](https://github.com/klen/pylama/issues/89) that Pylama was in need of maintenance updates. Python 3.6 warned that `async` was about to become a reserved keyword in Python 3.7. This meant that we could no longer have a module named [async] and [import from it].
 
 Finally, the release of Python 3.7 broke Pylama. Pylama no longer worked with Python 3.7. It failed with this error:
 
@@ -48,7 +48,7 @@ If you find that something that used to work on Pylama does not work on Pylava, 
 ## Request for Contributions
 Pylava is very new. The basic usage works fine. Although it is forked from an old and stable project, the renaming of the project, its package name, configuration parameters, etc. from `pylama` to `pylava` may have broken something. We request Pylama users to give Pylava a shot and if anything is found to be broken, [create an issue] to report it.
 
-At present, Pylava is being maintained by [a few collaborators](https://github.com/pyfocus/pylava/blob/master/AUTHORS.rst) who decided to revive the project and merge some of the pending pull requests to meet the current requirements of Python developers.
+At present, Pylava is being maintained by [a few collaborators](https://github.com/pylava/pylava/blob/master/AUTHORS.rst) who decided to revive the project and merge some of the pending pull requests to meet the current requirements of Python developers.
 
 To ensure that further development and maintenance of this project continues, we request users and contributors to report issues, send pull requests, and review pull requests.
 
@@ -63,6 +63,6 @@ We appreciate all the help we can get with regards to improving Pylava.
 [async]: https://github.com/klen/pylama/blob/c38d5988c7d152c6d9f6b1fcfba2e304decbbc75/pylama/async.py
 [import from it]: https://github.com/klen/pylama/blob/c38d5988c7d152c6d9f6b1fcfba2e304decbbc75/pylama/main.py#L10
 [pull request]: https://github.com/klen/pylama/pull/120
-[was forked from]: https://github.com/pyfocus/pylava/commit/118a6fbe438feae72f698b673565fbd3288e14bf
-[a tag]: https://github.com/pyfocus/pylava/releases/tag/0.0.0
-[create an issue]: https://github.com/pyfocus/pylava/issues
+[was forked from]: https://github.com/pylava/pylava/commit/118a6fbe438feae72f698b673565fbd3288e14bf
+[a tag]: https://github.com/pylava/pylava/releases/tag/0.0.0
+[create an issue]: https://github.com/pylava/pylava/issues
